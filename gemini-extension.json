@@ -1,0 +1,25 @@
+{
+  "name": "mcp-dutch-rental-listings",
+  "version": "1.0.3",
+  "description": "MCP server for Netherlands Rental Listings. Kamernet, HousingAnywhere, and anti-squat agency listings in one list. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-dutch-rental-listings": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-dutch-rental-listings"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
