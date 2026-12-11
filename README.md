@@ -2,7 +2,7 @@
 
 [![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-dutch-rental-listings/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-dutch-rental-listings) [![MCP Registry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.modelcontextprotocol.io%2Fv0%2Fservers%3Fsearch%3Dcom.mambabuilt%252Fmcp-dutch-rental-listings%26limit%3D1&query=%24.servers%5B0%5D._meta%5B%22io.modelcontextprotocol.registry%2Fofficial%22%5D.status&label=mcp%20registry&color=blue)](https://registry.modelcontextprotocol.io/v0/servers?search=com.mambabuilt/mcp-dutch-rental-listings&limit=1) [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-dutch-rental-listings)](https://www.npmjs.com/package/@mambalabsdev/mcp-dutch-rental-listings) [![npm downloads](https://img.shields.io/npm/dm/@mambalabsdev/mcp-dutch-rental-listings)](https://www.npmjs.com/package/@mambalabsdev/mcp-dutch-rental-listings) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-dutch-rental-listings)](https://github.com/mambalabsdev/mcp-dutch-rental-listings/blob/main/LICENSE) [![mcpservers.org](https://img.shields.io/badge/mcpservers.org-listed-blue)](https://mcpservers.org/servers/mambalabsdev/mcp-dutch-rental-listings) <a href="https://serverdex.io/server/com-mambabuilt-mcp-dutch-rental-listings?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="Dutch Rental Listings: listed on Serverdex" width="123" height="40" loading="lazy"></a>
 
-An MCP server for the Mamba Labs Netherlands Rental Listings actor on Apify. One deduplicated list of Dutch rentals, with registration status.
+An MCP server for the Mamba Labs Netherlands Rental Listings actor on Apify. One deduplicated list of Dutch rentals, with rent per square meter against the city median and registration status.
 
 ## What's Inside
 
@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Netherlands Rental Listings actor on Apify. One
 
 ## What it does
 
-Give a Dutch city, province, or the whole country. The actor reads Kamernet, HousingAnywhere, and 11 anti-squat agency sites over plain HTTP, merges them into one list without repeats, and returns rent, size, type, registration status with the proving sentence, hide reasons, and first seen and last seen per listing. It does not cover Pararius, Huurwoningen, Funda, or Gapph.
+Give a Dutch city, province, or the whole country. The actor reads Kamernet, HousingAnywhere, and 11 anti-squat agency sites over plain HTTP, merges them into one list without repeats, and returns rent, size, type, rent per square meter against the city median, rent changes across runs, registration status with the proving sentence, hide reasons, and first seen and last seen per listing. It does not cover Pararius, Huurwoningen, Funda, or Gapph.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search Netherlands rental listings",
     description:
-      "Search Kamernet, HousingAnywhere, and 11 Dutch anti-squat agency sites for one city, province, or the whole Netherlands. Returns one deduplicated list with rent, size, type, municipal registration status with the proving sentence, hide reasons, and new since last run flags. Detail pages and landlord message drafts on your own model key are optional. Pararius, Huurwoningen, Funda, and Gapph are not covered. Pay per event on Apify.",
+      "Search Kamernet, HousingAnywhere, and 11 Dutch anti-squat agency sites for one city, province, or the whole Netherlands. Returns one deduplicated list with rent, size, type, rent per square meter against the city median (rent_per_m2, city_median_rent_per_m2, rent_vs_median_pct), rent change tracking across runs (previous_rent_eur, rent_changed_at), municipal registration status with the proving sentence, hide reasons, and new since last run flags. Detail pages and landlord message drafts on your own model key are optional. Pararius, Huurwoningen, Funda, and Gapph are not covered. Pay per event on Apify.",
     annotations: {
       title: "Search Netherlands rental listings",
       readOnlyHint: false,
