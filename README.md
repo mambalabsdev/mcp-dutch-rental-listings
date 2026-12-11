@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Netherlands Rental Listings actor on Apify. One deduplicated list of Dutch rentals, with rent per square meter against the city median and registration status.
 
+![Netherlands Rental Listings output sample](docs/screenshots/dutch-rental-listings.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
