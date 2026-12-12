@@ -1,7 +1,7 @@
 {
   "name": "mamba-dutch-rental-listings",
   "displayName": "Netherlands Rental Listings",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Netherlands Rental Listings. Kamernet, HousingAnywhere, and anti-squat agency listings in one list. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -38,7 +38,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-dutch-rental-listings@1.0.3"
+        "@mambalabsdev/mcp-dutch-rental-listings@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
